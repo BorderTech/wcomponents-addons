@@ -2,21 +2,23 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
+	<groupId>com.github.bordertech.wcomponents</groupId>
 	<name>wcomponents-addons</name>
 	<artifactId>wcomponents-addons</artifactId>
 	<version>1.0.6-beta-2-SNAPSHOT</version>
 
 	<parent>
-		<groupId>com.github.bordertech.wcomponents</groupId>
-		<artifactId>wcomponents-parent</artifactId>
-		<version>1.5.16</version><!-- Keep this in sync with wc.version property below -->
+		<groupId>com.github.bordertech.common</groupId>
+		<artifactId>qa-parent</artifactId>
+		<version>1.0.26</version>
+		<relativePath />
 	</parent>
 
 	<packaging>pom</packaging>
 
 	<properties>
 		<bt.qa.skip>false</bt.qa.skip>
-		<wc.version>1.5.16</wc.version><!-- Keep this in sync with the parent version above -->
+		<wc.version>1.5.16</wc.version>
 		<dependency-check.skip>false</dependency-check.skip>
 	</properties>
 
@@ -39,8 +41,8 @@
 	</issueManagement>
 
 	<ciManagement>
-		<system>CircleCI</system>
-		<url>https://circleci.com/gh/bordertech/wcomponents-addons/</url>
+		<system>Github Actions</system>
+		<url>https://github.com/BorderTech/java-taskmaster/actions</url>
 	</ciManagement>
 
 	<dependencyManagement>

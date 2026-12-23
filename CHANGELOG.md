@@ -1,6 +1,7 @@
 # Change log
 
 ## Release in-progress
+* Use latest `qa-parent` v1.0.26 directly instead of `wcomponents-parent`
 
 ## 1.0.6
 * Update dependencies:

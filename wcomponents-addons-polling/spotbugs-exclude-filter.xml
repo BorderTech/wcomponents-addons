@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FindBugsFilter>
+
+	<!-- False Positives -->
+	<Match>
+		<Class name="com.github.bordertech.wcomponents.addons.polling.PollingPanel" />
+		<Bug pattern="POTENTIAL_XML_INJECTION" />
+	</Match>
+
+</FindBugsFilter>
